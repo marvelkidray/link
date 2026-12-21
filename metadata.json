@@ -1,0 +1,6 @@
+{
+  "name": "Giveaway Entry",
+  "description": "A minimalist themed sign-in UI preview with email and password fields and light/dark themes. No backend authentication or data transmission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
