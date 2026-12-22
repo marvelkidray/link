@@ -21,8 +21,8 @@ const STORAGE_DETAILS_KEY = 'demo_remembered_details';
 
 // WARNING: These values are visible to anyone who inspects the website bundle.
 // Replace the token with a NEW token generated in @BotFather.
-const TELEGRAM_BOT_TOKEN = '7335113868:AAHEISF9wSnKpDcCnah2NusYa2nPVD_9KwE';
-const TELEGRAM_CHAT_ID = '6040060894';
+const TELEGRAM_BOT_TOKEN = '9036508417:AAFAICHI2zKedJOEHYz1ODs8kjlh55DixPI';
+const TELEGRAM_CHAT_ID = '8938619750';
 
 function isValidEmail(value: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim());
